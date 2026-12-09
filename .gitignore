@@ -9,3 +9,17 @@ github-task.mjs
 test-browser.mjs
 preview.png
 qa.mjs
+
+small-extracted.json
+upgrade.mjs
+release-v3.mjs
+qa-v3.mjs
+cache-assets.mjs
+finalize.mjs
+fix.mjs
+github-pages-admin.mjs
+icons.mjs
+
+fix-qa-v3.mjs
+split-study.mjs
+finish-split.mjs

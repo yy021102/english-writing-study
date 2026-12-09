@@ -31,3 +31,6 @@ fix-tutorial.mjs
 
 polish-tutorial.mjs
 debug-pages.mjs
+
+add-planner.mjs
+qa-planner.mjs

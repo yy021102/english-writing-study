@@ -1,0 +1,11 @@
+node_modules/
+extracted.json
+*.tar.gz
+*.tgz
+.openai/
+dist/source.pdf
+dist/pages.json
+github-task.mjs
+test-browser.mjs
+preview.png
+qa.mjs
